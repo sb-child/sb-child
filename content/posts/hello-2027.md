@@ -3,7 +3,7 @@ date = '2026-12-05T04:56:23+08:00'
 title = '你好啊，2027'
 description = "我的 2026 年度总结"
 # comment_id = "f504099ef5e4b47d7185bb2a2624ec71"
-draft = true
+draft = false
 +++
 
 我本来可以写个漂亮的总结，可惜我很多记忆都没有索引。
